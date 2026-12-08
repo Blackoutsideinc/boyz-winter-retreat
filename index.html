@@ -46,6 +46,13 @@ a{color:var(--pine)}
 .brand i{width:12px;height:12px;border-radius:50%;background:var(--lav)}
 .nav a.link{text-decoration:none;font-weight:600;font-size:15px}
 .nav .btn{font-size:15px;padding:11px 20px}
+.quicknav{display:none}
+@media (max-width:760px){
+html{scroll-padding-top:118px}
+.quicknav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding:0 12px 10px}
+.quicknav a{display:flex;align-items:center;justify-content:center;min-height:40px;padding:6px 4px;border-radius:999px;background:var(--lav-3);border:1.5px solid var(--lav);color:var(--pine);font-weight:700;font-size:12px;text-align:center;text-decoration:none;line-height:1.1}
+.quicknav a:active{background:var(--lav)}
+}
 @media (max-width:760px){.nav a.link{display:none}.brand{font-size:17px}.brand i{display:none}}
 
 /* Hero */
@@ -323,6 +330,12 @@ footer .small{font-size:11px}
     <a class="link" href="#packing">Packing list</a>
     <a class="link" href="#colleges">Colleges</a>
     <button class="btn btn-sun" data-open="dlg-participant">Register</button>
+  </nav>
+  <nav class="quicknav" aria-label="Jump to section">
+    <a href="#about">About</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#facilitators">Facilitators</a>
+    <a href="#packing">Packing list</a>
   </nav>
 </header>
 
