@@ -110,18 +110,25 @@ a{color:var(--pine)}
 .day li span:first-child{font-weight:700;color:var(--muted)}
 
 /* Hike */
-.hike{background:var(--pine);color:#FBF6EE;padding:72px 24px 0;overflow:hidden}
-.hike .wrap{display:flex;flex-wrap:wrap;gap:36px}
-.hike-copy{flex:1 1 380px;min-width:0}
-.hike .kicker{color:var(--sun)}
-.hike-copy p{margin:16px 0 0;opacity:.92}
-.rain{padding:12px 16px;background:rgba(201,179,234,.16);border-radius:12px;font-size:15px}
-.routes{flex:1 1 520px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;align-self:flex-start}
-.route{background:var(--pine-2);border-radius:18px;padding:18px}
+.hike{background:linear-gradient(180deg,rgba(243,227,207,0) 0%,#F3E3CF 14%,#EDD6B8 50%,#E6CAA4 78%,rgba(250,247,242,0) 100%);color:var(--ink);padding:88px 24px 0;overflow:hidden}
+.hike .wrap{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start}
+.hike-copy{flex:1 1 440px;min-width:0}
+.hike-copy > p{margin:14px 0 0}
+.rock-stats{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.rock-stats li{background:rgba(255,255,255,.72);border-radius:14px;padding:12px 12px 10px}
+.rock-stats b{display:block;font-family:'Sunborn Sans One',sans-serif;font-weight:400;font-size:26px;line-height:1;color:var(--pine)}
+.rock-stats span{display:block;margin-top:6px;font-size:13px;line-height:1.3;color:var(--muted)}
+.hike-copy .src{font-size:12px;color:var(--muted);margin-top:10px}
+.hike-copy .src a{color:var(--muted)}
+.hike-plan{flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:14px}
+.hike-plan .lead{margin:0;font-size:19px;font-weight:600;color:var(--pine);line-height:1.45}
+.routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.route{background:var(--pine);color:#FBF6EE;border-radius:18px;padding:18px}
 .route p{margin:0;font-size:15px;opacity:.9}
-.route p.tag{font-size:13px;font-weight:700;color:var(--lav);text-transform:uppercase;opacity:1}
+.route p.tag{font-size:13px;font-weight:700;color:var(--sun);text-transform:uppercase;opacity:1}
 .route h3{margin:6px 0 8px;font-size:22px}
-.rock{display:block;width:100%;max-width:1440px;height:auto;margin:40px auto 0}
+.rain{margin:0;padding:12px 16px;background:rgba(255,255,255,.6);border-radius:12px;font-size:15px}
+.rock{display:block;width:calc(100% + 48px);max-width:none;height:auto;margin:48px -24px 0;-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent 100%);mask-image:linear-gradient(180deg,#000 62%,transparent 100%)}
 
 /* Facilitators */
 .team{padding:80px 24px 0}
@@ -225,7 +232,7 @@ p,li,dd{line-height:1.45}
 .pol{padding:6px 6px 18px}
 .about,.packing,.team{padding:38px 16px}
 .schedule,.register{padding:0 16px 38px}
-.hike{padding:38px 16px 0}
+.hike{padding:44px 16px 0}
 .kicker{font-size:10px;margin-bottom:6px}
 .h2,.colleges h2{font-size:24px}
 .about-card{padding:20px;gap:20px;border-radius:20px}
@@ -250,14 +257,21 @@ p,li,dd{line-height:1.45}
 .day ol{padding:10px 12px 12px;gap:8px}
 .day li{grid-template-columns:1fr;gap:0;font-size:11px}
 .hike .wrap{gap:20px}
-.hike-copy p{font-size:12px;margin-top:10px}
+.hike-copy > p{font-size:12px;margin-top:10px}
+.rock-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}
+.rock-stats li{padding:10px}
+.rock-stats b{font-size:20px}
+.rock-stats span{font-size:10px;margin-top:4px}
+.hike-copy .src{font-size:10px}
+.hike-plan{gap:10px}
+.hike-plan .lead{font-size:13px}
 .rain{font-size:11px;padding:10px 12px}
 .routes{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
 .route{padding:10px;border-radius:12px}
 .route p.tag{font-size:9px}
 .route h3{font-size:13px;margin:4px 0}
 .route p{font-size:10px}
-.rock{margin-top:24px}
+.rock{margin:24px -16px 0;width:calc(100% + 32px)}
 .team .lede{font-size:12px;margin-bottom:16px}
 .people{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .person{border-radius:14px}
@@ -425,14 +439,24 @@ footer .small{font-size:11px}
   <div class="wrap">
     <div class="hike-copy">
       <p class="kicker">Sunday spotlight</p>
-      <h2 id="hike-h" class="h2">Enchanted Rock, three ways</h2>
-      <p>Pick the hike that fits you. Each route is led by participants and mentors, and we’ll break for a packed lunch together at the park.</p>
-      <p class="rain">Rain plan: if it’s storming, we skip the dome and use outer trails or camp activities instead. We’ll check the forecast that week.</p>
+      <h2 id="hike-h" class="h2">Enchanted Rock</h2>
+      <p>Just outside Fredericksburg in the Texas Hill Country, Enchanted Rock is a massive pink granite dome that has drawn people for thousands of years. It formed from magma about a billion years ago and is still slowly peeling away in layers, like an onion. It’s also an International Dark Sky Park, which makes it one of the most unique places in Texas to stand on top of.</p>
+      <ul class="rock-stats" aria-label="Enchanted Rock by the numbers">
+        <li><b>425 ft</b><span>rise from base to summit</span></li>
+        <li><b>1,825 ft</b><span>summit elevation</span></li>
+        <li><b>640</b><span>acres of granite dome</span></li>
+        <li><b>~22 mi</b><span>of hiking trails</span></li>
+      </ul>
+      <p class="src">Source: <a href="https://tpwd.texas.gov/state-parks/enchanted-rock" target="_blank" rel="noopener">Texas Parks &amp; Wildlife</a></p>
     </div>
-    <div class="routes">
-      <div class="route"><p class="tag">Climb</p><h3>Summit Trail</h3><p>Straight up the granite dome for the big view.</p></div>
-      <div class="route"><p class="tag">Explore</p><h3>The Caves</h3><p>Scramble through boulders and rock passages.</p></div>
-      <div class="route"><p class="tag">Go long</p><h3>Perimeter Loop</h3><p>A longer walk circling the rock.</p></div>
+    <div class="hike-plan">
+      <p class="lead">Each route will be led by both participants and mentors, and together we’ll summit the top of the rock. We’ll break for a packed lunch at the park.</p>
+      <div class="routes">
+        <div class="route"><p class="tag">Climb</p><h3>Summit Trail</h3><p>Straight up the granite dome for the big view.</p></div>
+        <div class="route"><p class="tag">Explore</p><h3>The Caves</h3><p>Scramble through boulders and rock passages.</p></div>
+        <div class="route"><p class="tag">Go long</p><h3>Perimeter Loop</h3><p>A longer walk circling the rock.</p></div>
+      </div>
+      <p class="rain">Rain plan: if it’s storming, we skip the dome and use outer trails or camp activities instead. We’ll check the forecast that week.</p>
     </div>
   </div>
   <img class="rock" src="images/enchanted-rock.png" alt="Enchanted Rock, a pink granite dome rising above autumn brush" loading="lazy">
