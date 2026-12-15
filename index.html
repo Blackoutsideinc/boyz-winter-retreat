@@ -167,12 +167,18 @@ html{scroll-padding-top:118px}
 
 /* Register */
 .register{padding:0 24px 80px}
-.register .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.register .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media (max-width:700px){.register .wrap{grid-template-columns:1fr}}
 .reg{border-radius:24px;padding:32px}
 .reg .tag{margin:0;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
 .reg h3{margin-top:8px;font-size:32px;font-family:'Sunborn Sans One',sans-serif;font-weight:400}
 .reg p.body{margin:10px 0 22px}
 .reg.dark{background:var(--pine);color:#FBF6EE}.reg.dark .tag{color:var(--sun)}.reg.dark p.body{opacity:.9}
+.btn-lav-soft{background:var(--lav-3);color:var(--pine);border:2px solid var(--lav);padding:11px 20px}
+.reg.waiver{grid-column:1/-1;background:#fff;border:2px solid var(--lav);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px}
+.reg.waiver > div{flex:1 1 360px;min-width:0}
+.reg.waiver .tag{color:var(--lav-text)}
+.reg.waiver p.body{margin-bottom:0}
 .reg.light{background:var(--sun);color:var(--sun-ink)}
 
 /* Colleges */
@@ -366,6 +372,7 @@ footer .small{font-size:11px}
       <div class="stack">
         <button class="btn btn-sun" data-open="dlg-participant">Register as a participant</button>
         <button class="btn btn-outline" data-open="dlg-mentor">Sign up as a mentor</button>
+        <a class="btn btn-lav-soft" href="https://www.signwell.com/new_doc/STGVQOGLXu37cA2D/" target="_blank" rel="noopener">Sign the liability form</a>
       </div>
     </aside>
   </div>
@@ -521,6 +528,7 @@ footer .small{font-size:11px}
   <div class="wrap">
     <div class="reg dark"><p class="tag">Participants · ages 19–24</p><h3>Claim your spot</h3><p class="body">$25 registration. Spots are limited, and registration closes Friday, December 11.</p><button class="btn btn-sun" data-open="dlg-participant">Register now</button></div>
     <div class="reg light"><p class="tag">Mentors</p><h3>Walk alongside them</h3><p class="body">Co-lead small group pods, guide a hike route and hold space for real conversation.</p><button class="btn btn-lav" data-open="dlg-mentor">Sign up as a mentor</button></div>
+    <div class="reg waiver"><div><p class="tag">Everyone attending</p><h3>Sign the liability form</h3><p class="body">Every participant and mentor needs a signed liability form before the retreat. It takes a few minutes online.</p></div><a class="btn btn-sun" href="https://www.signwell.com/new_doc/STGVQOGLXu37cA2D/" target="_blank" rel="noopener">Sign the liability form</a></div>
   </div>
 </section>
 
@@ -545,8 +553,9 @@ footer .small{font-size:11px}
   </div>
   <div class="dlg-body">
     <p>Open to Black men ages 19–24. Here’s what to know before you register:</p>
-    <ul><li>$25 registration fee secures your spot</li><li>Registration closes Friday, December 11</li><li>Fri, Dec 18 – Mon, Dec 21 at Camp Texlake</li><li>Flying in? Book into Austin or San Antonio. On Monday, book flights departing Austin after 1:30 PM or San Antonio after 3:00 PM</li></ul>
+    <ul><li>$25 registration fee secures your spot</li><li>Registration closes Friday, December 11</li><li>Sign the liability form before you arrive</li><li>Fri, Dec 18 – Mon, Dec 21 at Camp Texlake</li><li>Flying in? Book into Austin or San Antonio. On Monday, book flights departing Austin after 1:30 PM or San Antonio after 3:00 PM</li></ul>
     <a class="btn btn-sun" id="link-participant" href="#" target="_blank" rel="noopener">Go to registration form</a>
+    <a class="btn btn-outline" href="https://www.signwell.com/new_doc/STGVQOGLXu37cA2D/" target="_blank" rel="noopener" style="margin-top:10px">Sign the liability form</a>
     <p class="fine">Questions? kendall@blackoutside.org</p>
   </div>
 </dialog>
